@@ -1,0 +1,6 @@
+{
+  "name": "BANK SMESA",
+  "description": "Aplikasi pencatatan keuangan BANK SMESA oleh CV NUMALA NETWORK dengan fitur multiuser admin & petugas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
